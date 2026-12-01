@@ -2,21 +2,17 @@ import React from "react"
 import { NavLink, Outlet } from "react-router-dom"
 
 export default function HostLayout() {
-  
-     
     const activeStyles = {
         fontWeight: "bold",
         textDecoration: "underline",
         color: "#161616"
     }
 
-
-    //this is the layout for the host pages, it contains the navigation links for the host pages and the outlet for the host pages and has an 'end' prop to end the problem of the links
     return (
         <>
             <nav className="host-nav">
                 <NavLink
-                    to="/host"
+                    to="."
                     end
                     style={({ isActive }) => isActive ? activeStyles : null}
                 >
@@ -24,14 +20,21 @@ export default function HostLayout() {
                 </NavLink>
 
                 <NavLink
-                    to="/host/income"
+                    to="income"
                     style={({ isActive }) => isActive ? activeStyles : null}
                 >
                     Income
                 </NavLink>
+                
+                <NavLink
+                    to="vans"
+                    style={({ isActive }) => isActive ? activeStyles : null}
+                >
+                    Vans
+                </NavLink>
 
                 <NavLink
-                    to="/host/reviews"
+                    to="reviews"
                     style={({ isActive }) => isActive ? activeStyles : null}
                 >
                     Reviews
