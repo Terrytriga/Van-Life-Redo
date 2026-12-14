@@ -19,6 +19,7 @@ import HostLayout from "./components/HostLayout"
 
 import "./server"
 
+
 function App() {
   return (
     <BrowserRouter>
@@ -40,6 +41,7 @@ function App() {
               <Route path="photos" element={<HostVanPhotos />} />
             </Route>
           </Route>
+          <Route path="*" element={<NotFound />}/>
         </Route>
       </Routes>
     </BrowserRouter>
